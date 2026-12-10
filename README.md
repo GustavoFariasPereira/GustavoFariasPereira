@@ -26,7 +26,7 @@ Tenho experiência no desenvolvimento de ponta a ponta: desde a modelagem de reg
 
 ### 🚀 Projetos em Destaque
 
-#### 📱 [AudVali (`AudVali_0.3` & `audvali-app`)](https://github.com/seu-usuario/AudVali_0.3)
+#### 📱 [AudVali (`AudVali_0.3` & `audvali-app`)](https://github.com/GustavoFariasPereira/AudVali_0.3)
 Sistema full-stack composto por API back-end e aplicativo mobile para gestão, validação e auditoria de atividades.
 - **Autenticação & Segurança:** Fluxo completo para colaboradores e administradores com verificação de e-mail (Resend), renovação deslizante de tokens (JWT), bloqueio por tentativas inválidas, expiração de senha e proteção contra *timing attacks*.
 - **Rastreabilidade:** Registro granular de logs de auditoria e monitoramento de sessões por nível de acesso.
@@ -38,8 +38,8 @@ Sistema full-stack composto por API back-end e aplicativo mobile para gestão, v
 ### 📊 Estatísticas no GitHub
 
 <p align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=SEU-USUARIO&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU-USUARIO&layout=compact&langs_count=6&theme=tokyonight"/>
+  <img height="165em" src="https://github-readme-stats-fast.vercel.app/api?username=GustavoFariasPereira&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="165em" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=GustavoFariasPereira&layout=compact&langs_count=6&theme=tokyonight&hide_border=true" />
 </p>
 
 ---
