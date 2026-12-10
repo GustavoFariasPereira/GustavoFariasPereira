@@ -6,24 +6,21 @@ Tenho experiência no desenvolvimento de ponta a ponta: desde a modelagem de reg
 
 ---
 
-### 🛠️ Stack & Ferramentas
+## 🚀 Tecnologias com as quais trabalho:
 
-**Linguagens**
-- TypeScript • JavaScript (ES6+)
-
-**Back-end & Banco de Dados**
-- Node.js • Express
-- MongoDB • Mongoose
-- Autenticação & Segurança: JWT (`jsonwebtoken`), `bcrypt`, Rate Limiting, controle de sessão por perfil e logs de auditoria
-- Integrações & Serviços: Resend SDK (envio de e-mails transacionais), APIs REST
-
-**Mobile & Front-end**
-- React Native • Expo • Expo Router
-- Consumo de APIs com Axios
-- Geração e compartilhamento de documentos (`expo-print`, `expo-sharing`, `expo-file-system`)
-
-**Ambiente & Versionamento**
-- Git • GitHub • PowerShell
+<div style="display: inline_block"><br>
+  <img align="center" alt="TypeScript" src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" />
+  <img align="center" alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img align="center" alt="Node.js" src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white" />
+  <img align="center" alt="Express" src="https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white" />
+  <img align="center" alt="MongoDB" src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" />
+  <img align="center" alt="React Native" src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  <img align="center" alt="Expo" src="https://img.shields.io/badge/Expo-1B1F23?style=for-the-badge&logo=expo&logoColor=white" />
+  <img align="center" alt="JWT" src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=JSON%20web%20tokens&logoColor=white" />
+  <img align="center" alt="Git" src="https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=git&logoColor=white" />
+  <img align="center" alt="GitHub" src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" />
+  <img align="center" alt="PowerShell" src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white" />
+</div>
 
 ---
 
@@ -35,8 +32,6 @@ Sistema full-stack composto por API back-end e aplicativo mobile para gestão, v
 - **Rastreabilidade:** Registro granular de logs de auditoria e monitoramento de sessões por nível de acesso.
 - **Mobile & Relatórios:** Aplicativo desenvolvido em React Native (Expo) com geração e exportação nativa de relatórios em PDF.
 - **Stack:** `TypeScript` `Node.js` `Express` `MongoDB` `Mongoose` `React Native` `Expo`
-
-*(Dica: adicione aqui mais 1 ou 2 projetos relevantes assim que estiverem prontos para exibição)*
 
 ---
 
@@ -51,5 +46,5 @@ Sistema full-stack composto por API back-end e aplicativo mobile para gestão, v
 
 ### 📫 Contato
 
-- **LinkedIn:** [linkedin.com/in/seu-perfil](https://linkedin.com/in/seu-perfil)
-- **E-mail:** seu-email@exemplo.com
+- **LinkedIn:** www.linkedin.com/in/gustavo-de-farias-532576268
+- **E-mail:** gustavod.fariaspereira@gmail.com
